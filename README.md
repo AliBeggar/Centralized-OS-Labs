@@ -6,6 +6,12 @@ A comprehensive collection of low-level systems programming labs and exercises w
 
 This repository bridges theoretical centralized operating system concepts with practical UNIX/Linux kernel interfaces and system calls. The labs span two semesters—progressing from process lifecycle management, synchronization, and System V IPC (`SYS1`) to virtual memory management, disk scheduling, and UNIX file systems (`SYS2`).
 
+## Available Labs
+
+- [Fork in the road](Fork-in-the-road/): process creation and hierarchy.
+- [Semaphores and mutual exclusion](Semaphores-%26-Mutual-Exclusion/): System V IPC, process precedence, producer–consumer examples, and dining philosophers.
+
+The semaphore lab README documents how to compile the examples on Linux.
 ## Curriculum & Lab Modules
 
 ### Part I: Operating Systems 1 (`SYS1`)

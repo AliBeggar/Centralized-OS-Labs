@@ -1,0 +1,14 @@
+*~
+*.bak
+*.o
+*.out
+/build/
+**/TP/TP
+**/Precedence
+**/Prog_Pj
+**/Producer
+**/Consumer
+**/main_prod_cons
+**/ConsumerProducer
+**/Tp_G2_test
+**/ipc
